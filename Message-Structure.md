@@ -1,10 +1,15 @@
 ## Example message payload
 `
 {
+
    "sent": "2019-07-03T02:18:28Z"
+
    "seq": 1,
+
    "id": "9903ED01-A73C-4874-8ABF-D2678E3AE23D",
+
    "body": "Hi there, how are you today?"
+
 }
 `
 ## Sent (sent)
