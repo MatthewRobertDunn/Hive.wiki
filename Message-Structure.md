@@ -9,7 +9,7 @@
         "id": "9903ED01-A73C-4874-8ABF-D2678E3AE23D",
         "seq": 1,
         "body": "Hi there, how are you today?"
-       }
+       },
     "sig": "IGg3yiRoymOEC/rjA9TQK4iak5JskRt29OrLF4bAA9bYQh5fyYoSSDXRIWFfxxun2FnQ8PhfJcuNejY3xSvRd6A="
 }
 ```
