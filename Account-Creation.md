@@ -7,11 +7,12 @@ User is prompted for a preferred alias, description, profile image.
 ### New BTC (or other) address is created
 User is prompted to deposit an amount of BTC into this address.
 
-### Signature
+### Signatures
 User profile and BTC address are signed by account private key
 
 ### Publish account Metadata
-Account metadata is published at hive://publickey/userprofile
+Account public key is signed by BTC account and included in user profile to prove BTC account ownership
+User profile is signed by account keypair
 
 ### Expiry 
 
