@@ -6,7 +6,7 @@
         "sent": "2019-07-03T02:18:2Z",
         "from": "1HHQ21atacEyV2kTyJdX6teSz4d8KFkNr9",
         "to": "1AqJt4413W7RkGhiJCZUKojWWm8kM2np1f",
-        "id": "9903ED01-A73C-4874-8ABF-D2678E3AE23D",
+        "id": "ntzWvsYQr0WqscYk5V6u9A==",
         "seq": 1,
         "body": "Hi there, how are you today?"
        },
