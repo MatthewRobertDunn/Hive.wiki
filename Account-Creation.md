@@ -16,6 +16,7 @@ Account metadata is published at hive://publickey/userprofile
 ## Expiry 
 
 Profiles not accessed for more than two years are expired
+
 Profiles with insufficient deposits are expired after 30 days.
 
 
