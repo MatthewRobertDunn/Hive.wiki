@@ -10,4 +10,6 @@ Alice and Bob go offline. Later, Carol and Dave come back online, and start chat
 
 Now the chat history is desynced between Carol and Dave's version, and Alice and Bob's version.
 
+(Note: Could also happen via a network split or such, so that everyone's online at the same time, just partially isolated from each other networkly speaking)
+
 We need to either come up with a merge operation, or have the history stored in the DHT rather than just among the chatters.
