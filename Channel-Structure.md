@@ -35,3 +35,17 @@ This document should be published at overlay address id
 Signature can be any channel owner, or admin.
 
 Users listed in "users" array are banned.
+
+## Channel Invites
+```
+{
+   "invites":{
+       "id":  "channelid",
+       "users": ["publickey1","publickey2" ],
+   },
+   "sig": "signature"
+}
+```
+Signature can be any channel owner, or admin.
+
+Users listed in "users" array are allowed to join the channel.
