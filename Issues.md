@@ -12,4 +12,4 @@ Now the chat history is desynced between Carol and Dave's version, and Alice and
 
 (Note: Could also happen via a network split or such, so that everyone's online at the same time, just partially isolated from each other networkly speaking)
 
-We need to either come up with a merge operation, or have the history stored in the DHT rather than just among the chatters.
+We need to come up with a merge protocol. (And possibly allow chat data to be stored in the DHT as well)
