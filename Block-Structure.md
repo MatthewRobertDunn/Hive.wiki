@@ -40,6 +40,7 @@ Hash of contents of "block:"
 An an array of public key / signature pairs.  
 
 user: public key of a trusted channel member
+
 sig: bitcoin signature of entire contents of block: node
 
 ## block
