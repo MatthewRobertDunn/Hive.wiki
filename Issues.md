@@ -22,7 +22,7 @@ Select blockchain with most messages or most senders, drop the other one
 
 Merge blockchains into one containing all messages from both
 
-### Include both blockchains in channel history?
+### Include both blockchains in channel history
 
 How would we present this to the users in a way that's not mind blowing?
 
