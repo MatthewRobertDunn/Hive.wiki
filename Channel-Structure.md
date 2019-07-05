@@ -34,7 +34,10 @@ This document should be published at overlay address id
 }
 ```
 Users listed in "bans" array are banned.
+
 Users listed in "invites" array are allowed to join the channel.
+
+Signature can be any valid owner or admin
 
 ## Todo: should there be special block publishers in addition to admins and owners?
 
