@@ -5,10 +5,12 @@ The minimum channel metadata is an owner(s), alias, rules, description
 ```
 {
    "channel":{
+       "id":  "256 bit guid",
        "alias": "Hive general chat channel!",
        "description": "description",
        "rules": "channel rules",
-       "owner": ["publickey1","publickey2" ]
+       "owners": ["publickey1","publickey2" ],
+       "admins": ["publickey2","publickey3" ],
    },
    "signed": "signature"
 }
@@ -18,4 +20,5 @@ Once created, the hive will store this document unless it hasn't been accessed f
 
 This document will not be replaced unless a new one has a valid signature by one of the existing owners. 
 
-This document should be published at overlay address sha256(alias)
+This document should be published at overlay address id
+
