@@ -33,19 +33,22 @@
 }
 ```
 
-## Hash (hash)
+# Hash (hash)
 Hash of contents of "block:"
 
-## Signatures (sigs)
+# Signatures (sigs)
 An an array of public key / signature pairs.  
 
-user: public key of a trusted channel member
+## User (user)
+Public key of a trusted channel member
 
-sig: bitcoin signature of entire contents of "block:"
+## Signature (sig)
+Bitcoin signature of entire contents of "block:"
 
-## Block (block)
+# Block (block)
+## Hash (hash)
+SHA256 hash of previous block
 
-Starts with hash of previous block. This is what creates the blockchain
-
-messages: Array of messages in the block
+## Messages (messages)
+Array of messages in the block
 
