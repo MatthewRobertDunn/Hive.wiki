@@ -1,6 +1,8 @@
 ```
 {
-   "hash":"md5 hash of block:",
+   "hash":"sha256 hash of block:",
+   "sigs":[ {"user":"1HHQ21atacEyV2kTyJdX6teSz4d8KFkNr9",
+            "sig":"IGg3yiRoymOEC/rjA9TQK4iak5JskRt29OrLF4bAA9bYQh5fyYoSSDXRIWFfxxun2FnQ8PhfJcuNejY3xSvRd6A="},],
    "block":{
       "prev":"md5 hash of previous block",
       "messages":[
