@@ -49,3 +49,6 @@ Users listed in "users" array are banned.
 Signature can be any channel owner, or admin.
 
 Users listed in "users" array are allowed to join the channel.
+
+## Todo: should there be special block publishers in addition to admins and owners?
+
