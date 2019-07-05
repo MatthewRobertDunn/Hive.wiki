@@ -43,7 +43,7 @@ user: public key of a trusted channel member
 
 sig: bitcoin signature of entire contents of block: node
 
-## block
+## Block (block)
 
 Starts with hash of previous block. This is what creates the blockchain
 
