@@ -50,5 +50,5 @@ Bitcoin signature of entire contents of "block:"
 SHA256 hash of previous block
 
 ## Messages (messages)
-Array of [messages(Message Structure)] in the block
+Array of [messages](Message Structure) in the block
 
