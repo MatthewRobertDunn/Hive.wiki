@@ -1,4 +1,4 @@
-## A potential desync issue that arises from chatroom history only being stored among the members of the chatroom
+## Channel split creates parallel blockchains
 
 Suppose there is a chatroom with four users, Alice, Bob, Carol, and Dave (in accordance with tradition)
 
