@@ -26,7 +26,7 @@ This document should be published at overlay address id
 ```
 {
    "bans":{
-       "id":  "channelid",
+       "channelid":  "channelid",
        "users": ["publickey1","publickey2" ],
    },
    "sig": "signature"
@@ -40,7 +40,7 @@ Users listed in "users" array are banned.
 ```
 {
    "invites":{
-       "id":  "channelid",
+       "channelid":  "channelid",
        "users": ["publickey1","publickey2" ],
    },
    "sig": "signature"
