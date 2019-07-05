@@ -12,7 +12,7 @@ The minimum channel metadata is an owner(s), alias, rules, description
        "owners": ["publickey1","publickey2" ],
        "admins": ["publickey2","publickey3" ],
    },
-   "signed": "signature"
+   "sig": "signature"
 }
 ```
 A single signature by any owner is sufficient to make this document valid. Thus only owners can change this document.
