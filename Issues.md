@@ -26,3 +26,7 @@ Merge blockchains into one containing all messages from both
 
 How would we present this to the users in a way that's not mind blowing?
 
+### Comments
+Big splits are probably rare
+
+Channel history is nice-to-have and not critical 
