@@ -22,13 +22,19 @@ This document will not be replaced unless a new one has a valid signature by one
 
 This document should be published at overlay address id
 
-## Channel Bans
+## Channel Admin Metadata
 ```
 {
-   "bans":{
-       "channelid":  "channelid",
-       "users": ["publickey1","publickey2" ],
-   },
+  "admin":{
+     "bans":{
+         "channelid":  "channelid",
+         "users": ["publickey1","publickey2" ],
+     },
+     "invites":{
+         "channelid":  "channelid",
+         "users": ["publickey1","publickey2" ],
+     }
+    },
    "sig": "signature"
 }
 ```
@@ -36,17 +42,6 @@ Signature can be any channel owner, or admin.
 
 Users listed in "users" array are banned.
 
-## Channel Invites
-```
-{
-   "invites":{
-       "channelid":  "channelid",
-       "users": ["publickey1","publickey2" ],
-   },
-   "sig": "signature"
-}
-```
-Signature can be any channel owner, or admin.
 
 Users listed in "users" array are allowed to join the channel.
 
