@@ -4,7 +4,7 @@
    "sigs":[ {"user":"1HHQ21atacEyV2kTyJdX6teSz4d8KFkNr9",
             "sig":"IGg3yiRoymOEC/rjA9TQK4iak5JskRt29OrLF4bAA9bYQh5fyYoSSDXRIWFfxxun2FnQ8PhfJcuNejY3xSvRd6A="},],
    "block":{
-      "prev":"md5 hash of previous block",
+      "prev":"sha256 hash of previous block",
       "messages":[
          {
             "msg":{
@@ -32,3 +32,19 @@
    }
 }
 ```
+
+## Hash (hash)
+Hash of contents of "block:"
+
+## Signatures (sigs)
+An an array of public key / signature pairs.  
+
+user: public key of a trusted channel member
+sig: bitcoin signature of entire contents of block: node
+
+## block
+
+Starts with hash of previous block. This is what creates the blockchain
+
+messages: Array of messages in the block
+
