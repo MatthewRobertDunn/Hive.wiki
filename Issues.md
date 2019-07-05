@@ -13,3 +13,16 @@ Now the chat history is desynced between Carol and Dave's version, and Alice and
 (Note: Could also happen via a network split or such, so that everyone's online at the same time, just partially isolated from each other networkly speaking)
 
 We need to come up with a merge protocol. (And possibly allow chat data to be stored in the DHT as well)
+
+### Drop parallel blockchain
+
+Select blockchain with most messages or most senders, drop the other one
+
+### Merge blockchains
+
+Merge blockchains into one containing all messages from both
+
+### Include both blockchains in channel history?
+
+How would we present this to the users in a way that's not mind blowing?
+
