@@ -1,4 +1,4 @@
-[messages](message structure)```
+```
 {
    "hash":"sha256 hash of block:",
    "sigs":[ {"user":"1HHQ21atacEyV2kTyJdX6teSz4d8KFkNr9",
