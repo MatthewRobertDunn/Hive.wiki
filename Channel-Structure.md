@@ -27,7 +27,7 @@ This document should be published at overlay address id
 {
   "admin_meta":{
     "channelid":  "channelid",
-    "members": ["publickey1","publickey2" ],
+    "members": ["publickey1","publickey2" ]
   }
    "sig": "signature"
 }
