@@ -27,15 +27,14 @@ This document should be published at overlay address id
 {
   "admin_meta":{
     "channelid":  "channelid",
-    "bans": ["publickey1","publickey2" ],
-    "invites": ["publickey1","publickey2" ],
+    "members": ["publickey1","publickey2" ],
   }
    "sig": "signature"
 }
 ```
-Users listed in "bans" array are banned.
+Users listed in "members" array are allowed to join the channel.
 
-Users listed in "invites" array are allowed to join the channel.
+All channels are invite only. 
 
 Signature can be any valid owner or admin
 
