@@ -25,8 +25,8 @@ This document should be published at overlay address id
 ## Channel Admin Metadata
 ```
 {
-  "members":{
-    "channelid":  "channelid",
+  "channelManifest":{
+    "channelId":  "channelId",
     "members": ["publickey1","publickey2" ]
   }
    "sig": "signature"
