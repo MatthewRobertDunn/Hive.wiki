@@ -38,5 +38,4 @@ All channels are invite only.
 
 A single signature by any owner or administrator is sufficient to make this document valid
 
-## Todo: should there be special block publishers in addition to admins and owners?
 
