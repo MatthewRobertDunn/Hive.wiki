@@ -36,7 +36,7 @@ Users listed in "members" array are allowed to join the channel.
 
 All channels are invite only. 
 
-Signature can be any valid owner or admin
+A single signature by any owner or administrator is sufficient to make this document valid
 
 ## Todo: should there be special block publishers in addition to admins and owners?
 
