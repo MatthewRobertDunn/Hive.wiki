@@ -4,7 +4,7 @@ The minimum channel metadata is an owner(s), alias, rules, description
 
 ```
 {
-   "body":{
+   "channel":{
        "id":  "256 bit guid",
        "alias": "Hive general chat channel!",
        "description": "description",
