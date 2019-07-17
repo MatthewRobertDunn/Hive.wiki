@@ -1,3 +1,4 @@
+# Deprecated. Blocks will no longer be used due to missing-message attacks 
 ```
 {
    "hash":"sha256 hash of block",
