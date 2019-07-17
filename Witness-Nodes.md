@@ -5,7 +5,7 @@ Witness nodes are DHT nodes responsible for keeping a list of message ids, and h
 
 ### POST hive://{channelId}/witness/
 
-Posts a new [Proof Of Witness](Proof-Of-Witness)to this node 
+Posts a new [Proof Of Witness](Proof-Of-Witness) to this node 
 
 ### GET hive://{channelId}/witness/{messageId}
 
