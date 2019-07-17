@@ -12,7 +12,7 @@
     "reply": "messageId",
     "txt": "Hi there, how are you today?"
    },
-  "bodySig": {sig}
+ "bodySig": {sig}
 }
 ```
 ## From
