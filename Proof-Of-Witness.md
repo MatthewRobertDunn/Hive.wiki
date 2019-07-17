@@ -9,6 +9,16 @@ When a member of a channel receives a message.
 2. Channel member signs header and signature
 ```
 {
-
-
-}```
+  "witness":{
+    "header": {
+      "sent": "2019-07-03T02:18:2Z",
+      "from": "1HHQ21atacEyV2kTyJdX6teSz4d8KFkNr9",
+      "to": "1AqJt4413W7RkGhiJCZUKojWWm8kM2np1f",
+      "id": "ntzWvsYQr0WqscYk5V6u9A==",
+     },
+   "headerSig": {sig},
+   "witnessedDate": "2019-07-03T02:18:5Z"
+  },
+  "witnessSig": {sig}
+}
+```
