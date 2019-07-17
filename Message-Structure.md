@@ -8,10 +8,10 @@
       "to": "1AqJt4413W7RkGhiJCZUKojWWm8kM2np1f",
       "id": "ntzWvsYQr0WqscYk5V6u9A==",
      },
-  "headerSig": {sig},
-    "body": {
-      "reply": "messageId",
-      "txt": "Hi there, how are you today?"
+   "headerSig": {sig},
+     "body": {
+       "reply": "messageId",
+       "txt": "Hi there, how are you today?"
      },
   },
  "msgSig": {sig}
