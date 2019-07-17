@@ -1,18 +1,20 @@
 ## Example message payload
 ```
 {
-  "header": {
-    "sent": "2019-07-03T02:18:2Z",
-    "from": "1HHQ21atacEyV2kTyJdX6teSz4d8KFkNr9",
-    "to": "1AqJt4413W7RkGhiJCZUKojWWm8kM2np1f",
-    "id": "ntzWvsYQr0WqscYk5V6u9A==",
-   },
-"headerSig": {sig},
-  "body": {
-    "reply": "messageId",
-    "txt": "Hi there, how are you today?"
-   },
- "bodySig": {sig}
+  msg:{
+    "header": {
+      "sent": "2019-07-03T02:18:2Z",
+      "from": "1HHQ21atacEyV2kTyJdX6teSz4d8KFkNr9",
+      "to": "1AqJt4413W7RkGhiJCZUKojWWm8kM2np1f",
+      "id": "ntzWvsYQr0WqscYk5V6u9A==",
+     },
+  "headerSig": {sig},
+    "body": {
+      "reply": "messageId",
+      "txt": "Hi there, how are you today?"
+     },
+  },
+ "msgSig": {sig}
 }
 ```
 ## From
