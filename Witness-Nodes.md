@@ -1,5 +1,5 @@
 ## Introduction
-Witness nodes are DHT nodes responsible for keeping a list of message ids, and how many verified witnesses are associated with each message
+Witness nodes are DHT nodes responsible for keeping a list of message ids, and how many verified witnesses have witnessed each message
 
 ## API
 
