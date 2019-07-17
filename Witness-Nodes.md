@@ -22,5 +22,8 @@ Returns an array of all message Ids, and a count of witnesses
 Response:
 
 ```
-[{id: "messageId1", num: "2"},{id: "messageId2", num: "12"}{id: "messageId3", num: "42"}
+{
+   messageIds: ["messageId1","messageId2","messageId3"],
+   witnesses: [5,6,10]
+}
 ```
