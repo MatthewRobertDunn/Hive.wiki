@@ -9,9 +9,9 @@
       "id": "ntzWvsYQr0WqscYk5V6u9A==",
      },
    "headerSig": {sig},
-     "body": {
-       "reply": "messageId",
-       "txt": "Hi there, how are you today?"
+   "body": {
+      "reply": "messageId",
+      "txt": "Hi there, how are you today?"
      },
   },
  "msgSig": {sig}
