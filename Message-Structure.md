@@ -18,7 +18,7 @@
 }
 ```
 ## From
-Bitcoin exported public key of who the message is from
+Bitcoin exported public key of who the message is from. If the from field is missing, we assume the message is from the public key used to sign the header
 
 ## To
 Bitcoin exported public key of who the message is for
