@@ -21,5 +21,16 @@ Request:
 }
 ```
 Response:
-
+```
+[
+  {
+     "address": "address1",
+     "uris": ["http://node1:5000"]
+  },
+  {
+     "address": "address2",
+     "uris": ["http://node2:5000"]
+  }
+]
+```
 
