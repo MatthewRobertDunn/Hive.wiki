@@ -42,12 +42,12 @@ Returns the target node's hive address as a base64 encoded string
 This function differs from the GET version in that it allows you to pass your own node's contact details.
 
 Request:
-
+```
 {
    "address": "myaddress",
    "uris": ["http://mynode:5000"]
 }
-
+```
 Response:
 base64 encoded address of node's address.
 
