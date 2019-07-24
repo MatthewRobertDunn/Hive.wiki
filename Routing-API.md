@@ -1,11 +1,11 @@
 ## Introduction
 Hive routing is based on Kademlia and thus has as similar API
 
-## GET http://server/closecontacts?address={address}
+## GET http://node/v1/hive/closecontacts?address={address}
 
 Returns a list of contacts closest to the hive address {address} stored in this node's routing table.
 
-## POST http://server/closecontacts
+## POST http://node/v1/hive/closecontacts
 
 Returns a list of contacts closest to the hive address {address} stored in this node's routing table.
 This function differs from the GET version in that it allows you to pass your own node's contact details.
@@ -33,4 +33,25 @@ Response:
   }
 ]
 ```
+## GET http://server/v1/address
+
+Returns the target node's hive address as a base64 encoded string
+
+## POST http://node/v1/address
+
+This function differs from the GET version in that it allows you to pass your own node's contact details.
+
+Request:
+
+{
+   "address": "myaddress",
+   "uris": ["http://mynode:5000"]
+}
+
+Response:
+base64 encoded address of node's address.
+
+
+ 
+
 
