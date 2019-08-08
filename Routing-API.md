@@ -33,7 +33,7 @@ Response:
   }
 ]
 ```
-## GET http://server/v1/address
+## GET http://node/v1/address
 
 Returns the target node's hive address as a base64 encoded string
 
