@@ -18,10 +18,10 @@
 }
 ```
 ## From
-Bitcoin exported public key of who the message is from. If the from field is missing, we assume the message is from the public key used to sign the header
+Hive Id of who the message is from. If the from field is missing, we assume the message is from the public key used to sign the header
 
 ## To
-Bitcoin exported public key of who the message is for
+Hive Id of who the message is for
 
 ## Sent (sent)
 UTC date/time the message was sent in ISO8601 format.
@@ -36,4 +36,4 @@ Optional, this message is a reply to message indicated
 Actual content of message.
 
 ## Signature
-Bitcoin message signature of entire contents of indicated node. Signed by private key of From
+Hive signature of entire contents of indicated node. Signed by private key of From
